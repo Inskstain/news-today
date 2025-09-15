@@ -1,0 +1,36 @@
+.news-item-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.news-item-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-headline {
+  font-size: 1.5em;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.news-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.news-story {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.news-source {
+  color: #777;
+  font-size: 0.9em;
+}
